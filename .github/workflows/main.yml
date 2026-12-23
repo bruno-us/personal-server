@@ -1,0 +1,9 @@
+name: personal-server
+run-name: ${{ github.actor }}'s server
+on: workflow_dispatch
+jobs:
+  worker-thread:
+    runs-on: ubuntu-latest
+    steps:
+      - run: apt install fastfetch
+      - run: fastfetch
