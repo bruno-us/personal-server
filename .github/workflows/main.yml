@@ -5,6 +5,7 @@ jobs:
   worker-thread:
     runs-on: ubuntu-latest
     steps:
-      - run: sudo apt install python3
-      - run: sudo apt install python3-requests
-      - run: sudo apt install bwrap
+      - run: sudo apt -y update # Update before installing packages
+      - run: sudo apt -y install python3
+      - run: sudo apt -y install python3-requests
+      - run: sudo apt -y install bubblewrap
