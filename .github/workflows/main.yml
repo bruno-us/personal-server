@@ -5,5 +5,6 @@ jobs:
   worker-thread:
     runs-on: ubuntu-latest
     steps:
-      - run: sudo apt install fastfetch
-      - run: fastfetch
+      - run: sudo apt install python3
+      - run: sudo apt install python3-requests
+      - run: sudo apt install bwrap
