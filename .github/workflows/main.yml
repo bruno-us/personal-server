@@ -6,6 +6,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: sudo apt -y update # Update before installing packages
+      # Python3
       - run: sudo apt -y install python3
+      - run: sudo apt -y install python3-pip
       - run: sudo apt -y install python3-requests
+      - run: sudo pip install ddgs
+      # Sandbox Isolation
       - run: sudo apt -y install bubblewrap
+      
